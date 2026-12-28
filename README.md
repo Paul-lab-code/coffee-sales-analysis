@@ -14,9 +14,9 @@ Cleaning and exploring one year (2025) of daily coffee shop sales with NumPy, pa
 - Saturday is the strongest weekday, Tuesday the weakest
 - May has the highest monthly total, September the lowest
 
-![Average sales by weekday](images/weekday_sales.png)
+![Average sales by weekday](coffee-sales-analysis/images/weekday_sales.png)
 ![Monthly sales](coffee-sales-analysis/images/monthly_sales.png)
-![Daily sales and rolling average](images/trend.png)
+![Daily sales and rolling average](coffee-sales-analysis/images/trend.png)
 
 ## Run it
 ```bash
