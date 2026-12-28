@@ -21,5 +21,5 @@ Cleaning and exploring one year (2025) of daily coffee shop sales with NumPy, pa
 ## Run it
 ```bash
 pip install -r requirements.txt
-jupyter notebook coffee_sales_analysis.ipynb
+jupyter notebook coffee_sales_analysis..ipynb
 ```
