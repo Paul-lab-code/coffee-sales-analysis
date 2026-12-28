@@ -1,25 +1,67 @@
 # Coffee Shop Daily Sales Analysis
 
-Cleaning and exploring one year (2025) of daily coffee shop sales with NumPy, pandas and Matplotlib.
+Exploratory data analysis of one year (2025) of daily coffee shop sales using Python, Pandas, NumPy and Matplotlib.
 
-> The data is **synthetic**, generated inside the notebook with a fixed random seed.
+> **Note:** The dataset is synthetic and generated inside the notebook using a fixed random seed.
 
-## What it does
-- Parses and sorts dates, and removes a duplicated day
-- Restores 5 missing days and fills gaps by linear interpolation
-- Finds the best and worst days, weekdays and months
-- Plots the trend with a 7-day rolling average
+## What the Project Does
 
-## Key findings
-- Saturday is the strongest weekday, Tuesday the weakest
-- May has the highest monthly total, September the lowest
+- Parses and sorts dates and removes a duplicated day.
+- Identifies and restores missing dates.
+- Uses linear interpolation to fill missing values.
+- Analyses daily and weekly sales patterns.
+- Identifies the best and worst days, weekdays and months.
+- Examines monthly sales totals and average daily sales.
+- Visualises sales trends using charts and a 7-day rolling average.
 
-![Average sales by weekday](coffee-sales-analysis/images/weekday_sales.png)
-![Monthly sales](coffee-sales-analysis/images/monthly_sales.png)
-![Daily sales and rolling average](coffee-sales-analysis/images/trend.png)
+## Key Findings
 
-## Run it
+- Saturday is the strongest weekday, while Tuesday is the weakest.
+- May has the highest monthly total sales, while September has the lowest.
+
+## Tools Used
+
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Jupyter Notebook
+
+## How to Run the Project
+
+Clone the repository:
+
+```bash
+git clone https://github.com/Paul-lab-code/coffee-sales-analysis.git
+```
+
+Navigate to the project folder:
+
+```bash
+cd coffee-sales-analysis/coffee-sales-analysis
+```
+
+Install the required libraries:
+
 ```bash
 pip install -r requirements.txt
-jupyter notebook coffee_sales_analysis.ipynb
+```
+
+Launch the Jupyter Notebook:
+
+```bash
+jupyter notebook coffee_sales_student.ipynb
+```
+
+## Project Structure
+
+```text
+coffee-sales-analysis/
+│
+├── README.md
+│
+└── coffee-sales-analysis/
+    ├── coffee_sales_student.ipynb
+    ├── requirements.txt
+    └── project images and other assets
 ```
